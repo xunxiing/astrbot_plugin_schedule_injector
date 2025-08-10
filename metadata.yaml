@@ -1,0 +1,7 @@
+name: astrbot_plugin_schedule_injector
+label: "Schedule Injector"
+author: "xunxiing"
+description: "在 LLM 请求前注入日程/目标上下文，并在回复后解析隐藏 JSON 更新日程。支持白名单、每日目标与微目标"
+version: "0.1.0"
+homepage: ""
+license: MIT

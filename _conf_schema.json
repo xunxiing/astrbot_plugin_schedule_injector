@@ -1,0 +1,42 @@
+{
+  "whitelist": {
+    "description": "仅对这些会话启用（填 unified_msg_origin；为空代表全部启用）",
+    "type": "list",
+    "default": []
+  },
+  "inject_calendar": {
+    "description": "在每次 LLM 调用前注入日程与目标上下文",
+    "type": "bool",
+    "default": true
+  },
+  "auto_day_plan": {
+    "description": "每天开始若当日日程为空，自动让 LLM 生成一整天日程（隐形 JSON）",
+    "type": "bool",
+    "default": true
+  },
+  "enable_daily_goal": {
+    "description": "允许 LLM/命令写入今日目标（默认关闭）",
+    "type": "bool",
+    "default": false
+  },
+  "enable_micro_goals": {
+    "description": "允许生成/写入微目标（默认关闭）",
+    "type": "bool",
+    "default": false
+  },
+  "micro_goal_provider_id": {
+    "description": "微目标专用 provider id；为空则沿用聊天 provider",
+    "type": "string",
+    "default": ""
+  },
+  "context_backlog_limit": {
+    "description": "注入上下文时最多带入多少条 backlog",
+    "type": "int",
+    "default": 8
+  },
+  "strip_plan_block": {
+    "description": "在给用户发消息前剥离隐藏计划 JSON",
+    "type": "bool",
+    "default": true
+  }
+}
