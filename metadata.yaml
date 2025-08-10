@@ -5,3 +5,4 @@ description: "在 LLM 请求前注入日程/目标上下文，并在回复后解
 version: "0.1.0"
 homepage: ""
 license: MIT
+repo: "https://github.com/xunxiing/astrbot_plugin_schedule_injector"
